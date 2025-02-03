@@ -1,0 +1,1 @@
+A town completely inhabited by animated objects, a'la the broomsticks from Fantasia.
