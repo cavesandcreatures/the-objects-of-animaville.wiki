@@ -1,4 +1,4 @@
-- Weed/Monsieur Pamplemousse
+- **Weed/Monsieur Pamplemousse**
     * CHARACTERISTICS
         - artificer who works with Flower to maintain the town
         - has a French accent
@@ -14,7 +14,7 @@
     * RED HERRING
         - sometimes jealous of the time Flower spends with the constructs, doesn't fully trust the animated objects
 
-- Flower
+- **Flower**
     * CHARACTERISTICS
         - wizard who specializes in animating objects
         - has a southern accent
@@ -33,7 +33,7 @@
     * RED HERRING
         - truly wants the best for the constructs but is clearly not in control of them, struggles to understand and communicate with them
 
-- C.A.R.E. — Coalition for Animated Rights & Equality
+- **C.A.R.E. — Coalition for Animated Rights & Equality**
     * brand new organization that is centralized to this town, only members are Flower and Weed
     * attempts to provide job placement and skills, housing, help communicating, and emotional support for animate objects
     * they refer to animate objects as Animated Constructs, or AC for short.
