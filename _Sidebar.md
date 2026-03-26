@@ -1,7 +1,7 @@
 # Overview Materials
-[Synopsis][synopsis]
-
 [Who Will Enjoy This Adventure][wweta]
+
+[Synopsis][synopsis]
 
 [Plot][plot]
 
