@@ -5,7 +5,7 @@
 
 ---
 
-- Broom
+- **Broom**
     * CHARACTERISTICS
         - keeps its living space tidy, is OBSESSIVE with cleaning
         - hates spiders and other bugs
@@ -21,7 +21,7 @@
 
 ---
 
-- Broken Broom
+- **Broken Broom**
     * the break is not clean (as it would be with a sword, perhaps) but splintered, clearly due to some amount of pressure on its handle
         - unbeknownst to the players, a mimic snapped it with its tongue
     * it's slightly wet at the break
@@ -30,7 +30,7 @@
 
 ---
 
-- Dust Pan
+- **Dust Pan**
     * CHARACTERISTICS
         - sometimes tries to clean something up without the broom's help, but ends up needing the broom everytime (sad!)
         - understands how to put stuff in it's tray and move/dump it
@@ -48,7 +48,7 @@
 
 ---
 
-- Sword and Shield
+- **Sword and Shield**
     * CHARACTERISTICS
         - act in tandem as a guardian to other people and objects, though they don't exactly get along
         - is heavy, and moves somewhat slowly, but can be dangerous
@@ -66,7 +66,7 @@
 
 ---
 
-- Fireplace Tools
+- **Fireplace Tools**
     * CHARACTERISTICS
         - includes the poker, the blower, and log grabber
         - they work in teams, and can synchronize easily even when they're not near each other
@@ -82,7 +82,7 @@
 
 ---
 
-- Gardening Tools
+- **Gardening Tools**
     * CHARACTERISTICS
         - a team of a trowel and a watering can
         - like the fireplace objects, these can work together and communicate with each other perfectly
@@ -97,7 +97,7 @@
 
 ---
 
-- Guitar
+- **Guitar**
     * CHARACTERISTICS
         - can play itself, but also has to learn songs like a human, and so it must practice
         - expresses emotions and communicates through chords
@@ -111,7 +111,7 @@
 
 ---
 
-- Art Supplies
+- **Art Supplies**
     * Able to sketch just about anything, but how accurately?
     * CHARACTERISTICS
         - various Paints and their brushes
@@ -129,7 +129,7 @@
 
 ---
 
-- Towel
+- **Towel**
     * CHARACTERISTICS
         - can roll itself up to move around faster than using normal levitation
         - sort of like the rug from Aladdin, but not as smart
@@ -147,7 +147,7 @@
 
 ---
 
-- Mop and Bucket
+- **Mop and Bucket**
     * CHARACTERISTICS
         - 
     * RELATIONSHIPS
@@ -160,7 +160,7 @@
 
 ---
 
-- Fork and Spoon
+- **Fork and Spoon**
     * CHARACTERISTICS
         - they've been buried in the garden by the gardening tools after a mimic destroyed them
         - Weed and Flower might mention them but they think they ran away together (just like the poem)
