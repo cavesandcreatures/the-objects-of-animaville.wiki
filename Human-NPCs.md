@@ -14,6 +14,8 @@
     * RED HERRING
         - sometimes jealous of the time Flower spends with the constructs, doesn't fully trust the animated objects
 
+---
+
 - **Flower**
     * CHARACTERISTICS
         - wizard who specializes in animating objects
@@ -32,6 +34,8 @@
         - can help the players communicate with the objects and get them on the right track
     * RED HERRING
         - truly wants the best for the constructs but is clearly not in control of them, struggles to understand and communicate with them
+
+---
 
 - **C.A.R.E. — Coalition for Animated Rights & Equality**
     * brand new organization that is centralized to this town, only members are Flower and Weed
