@@ -149,7 +149,7 @@
 
 - **Mop and Bucket**
     * CHARACTERISTICS
-        - 
+        - todo
     * RELATIONSHIPS
         - worked alongside the broom and dustpan, typically cleaning floors after they had finished sweeping
     * LANGUAGE
