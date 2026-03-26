@@ -1,6 +1,6 @@
 # The Objects of Animaville
 
-## Overview Materials
+# Overview Materials
 * [Synopsis][synopsis]
 * [Who Will Enjoy This Adventure][wweta]
 * [Plot][plot]
