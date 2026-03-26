@@ -112,10 +112,10 @@
 ---
 
 - **Art Supplies**
-    * Able to sketch just about anything, but how accurately?
     * CHARACTERISTICS
         - various Paints and their brushes
         - the broom was unable to clean any of these things
+        - able to sketch just about anything, but how accurately?
     * RELATIONSHIPS
         - drove the broom nuts because it didn't understand artwork, and thought these tools were always dirty
     * LANGUAGE
