@@ -4,4 +4,4 @@ The animated objects struggle to function properly when they are first animated,
 
 While the players are in town, there is a murder: the animated broom has been snapped in half! The players will have to play through a murder mystery to discover the truth, interrogating anyone-- or anything-- they suspect of being the murderer.
 
-The murderer is a mimic who is hiding in plain sight, or maybe even pretending to be an animated object. Once the mystery is solved-- or close to it-- the mimic will present itself (and it's friends?) as having semi-infiltrated the town, and the players get to do a final battle against it/them.
+There's a twist ending: the murderer is a mimic (or more than one) who is hiding in plain sight, maybe even pretending to be an animated object. Once the mystery is solved-- or close to it-- the mimic will present itself/themselves as having semi-infiltrated the town, and the players get to do a final battle against it/them.
