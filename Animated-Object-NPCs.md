@@ -3,6 +3,8 @@
 * All objects are somewhat poor at communication, and give best results when prompted with familiar concepts (e.g., gardening tools need gardening terms)
 * None of them are guilty of the crime, but they might have a hard time conveying that
 
+---
+
 - Broom
     * CHARACTERISTICS
         - keeps its living space tidy, is OBSESSIVE with cleaning
@@ -17,12 +19,16 @@
     * RED HERRING
         - will work itself so much that it ignores danger and could potentially get hurt
 
+---
+
 - Broken Broom
     * the break is not clean (as it would be with a sword, perhaps) but splintered, clearly due to some amount of pressure on its handle
         - unbeknownst to the players, a mimic snapped it with its tongue
     * it's slightly wet at the break
     * re-animating can be used as a last resort. Doing so will cause it to weakly try to clean up a mess nearby
     * when the re-animate spell ends, it could fall so that the handle is pointing towards the mimic
+
+---
 
 - Dust Pan
     * CHARACTERISTICS
@@ -40,6 +46,8 @@
     * RED HERRING
         - might have gotten sick of needing the broom all the time and wanted to prove itself
 
+---
+
 - Sword and Shield
     * CHARACTERISTICS
         - act in tandem as a guardian to other people and objects, though they don't exactly get along
@@ -56,6 +64,8 @@
         - is large, and accidently sometimes overly aggressive with other constructs
     * Note: Flower has locked away previous attempts at animating weapons in the wizard's shed
 
+---
+
 - Fireplace Tools
     * CHARACTERISTICS
         - includes the poker, the blower, and log grabber
@@ -70,6 +80,8 @@
     * RED HERRING
         - they used to build fires with inappropriate kindling, but are much smarter now
 
+---
+
 - Gardening Tools
     * CHARACTERISTICS
         - a team of a trowel and a watering can
@@ -83,6 +95,8 @@
     * RED HERRING
         - the broom HATED these things because they brought wet dirt everywhere they went; they didn't like getting cleaned
 
+---
+
 - Guitar
     * CHARACTERISTICS
         - can play itself, but also has to learn songs like a human, and so it must practice
@@ -94,6 +108,8 @@
     * KNOWLEDGE
     * RED HERRING
     * Note: any DMs who can play guitar might find it fun to incorporate that into roleplaying the guitar
+
+---
 
 - Art Supplies
     * Able to sketch just about anything, but how accurately?
@@ -111,6 +127,8 @@
     * RED HERRING
         - tenuous relationship with the broom
 
+---
+
 - Towel
     * CHARACTERISTICS
         - can roll itself up to move around faster than using normal levitation
@@ -127,6 +145,8 @@
     * RED HERRING
         - always refused help cleaning itself from the broom, preferred to shake itself out
 
+---
+
 - Mop and Bucket
     * CHARACTERISTICS
         - 
@@ -137,6 +157,8 @@
     * KNOWLEDGE
     * RED HERRING
         - the wetness found around the broom's handle might be traced to them, although it is actually saliva from a mimic
+
+---
 
 - Fork and Spoon
     * CHARACTERISTICS
