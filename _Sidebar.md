@@ -1,10 +1,12 @@
 # Overview Materials
-* [Synopsis][synopsis]
-* [Who Will Enjoy This Adventure][wweta]
-* [Plot][plot]
+[Synopsis][synopsis]
+
+[Who Will Enjoy This Adventure][wweta]
+
+[Plot][plot]
 
 # Running the Game
-* [Key Adventure Points][kap]
+[Key Adventure Points][kap]
 
 [synopsis]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Synopsis
 [wweta]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Who-Will-Enjoy-this-Adventure%3F
