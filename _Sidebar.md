@@ -5,14 +5,15 @@
 
 [Plot][plot]
 
-# Running the Game
-[Key Adventure Points][kap]
-
+# NPCs
 [Human NPCs][hnpc]
 
 [Animated Object NPCs][aonpc]
 
 [Mimic NPCs][mimic]
+
+# Running the Game
+[Key Adventure Points][kap]
 
 [Running the Interrogations][inter]
 
