@@ -20,7 +20,7 @@
 [wweta]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Who-Will-Enjoy-this-Adventure%3F
 [plot]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Plot
 [kap]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Key-Adventure-Points
-[hnpc]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Cast-of-Characters
-[aonpc]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Animated-Objects
-[mimic]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Mimics
+[hnpc]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Human-NPCs
+[aonpc]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Animated-Object-NPCs
+[mimic]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Mimic-NPCs
 [inter]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Running-the-Interrogations
