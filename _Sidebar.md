@@ -12,6 +12,8 @@
 
 [Animated Object NPCs][aonpc]
 
+[Mimic NPCs][mimic]
+
 [Running the Interrogations][inter]
 
 [synopsis]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Synopsis
@@ -20,4 +22,5 @@
 [kap]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Key-Adventure-Points
 [hnpc]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Cast-of-Characters
 [aonpc]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Animated-Objects
+[mimic]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Mimics
 [inter]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Running-the-Interrogations
