@@ -12,7 +12,7 @@
         - dabbles in minor mending and repair: can use this to repair the broom and bring it back to life temporarily
         - if the players don't figure out that the murderer is a mimic, he will figure it out and reveal it
     * RED HERRING
-        - sometimes jealous of the time Flower spends with the constructs, doesn't fully trust the animated objects
+        - sometimes jealous of the time Flower spends with the constructs, and doesn't fully trust the animated objects, maybe leading the players theorize that he is the murderer
 
 ---
 
