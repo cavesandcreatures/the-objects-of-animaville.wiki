@@ -105,6 +105,8 @@
         - gets along best with the art supplies
         - didn't spend much time with the broom
     * LANGUAGE
+        - understands the emotions that music can evoke, such as when to play happy music vs sad music
+        - understands the meaning of "quiet time", and volume in general
     * KNOWLEDGE
     * RED HERRING
     * Note: any DMs who can play guitar might find it fun to incorporate that into roleplaying the guitar
