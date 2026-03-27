@@ -32,11 +32,11 @@
 
 - **Dust Pan**
     * CHARACTERISTICS
-        - sometimes tries to clean something up without the broom's help, but ends up needing the broom everytime (sad!)
+        - sometimes tries to clean something up without the broom's help, but ends up needing the broom everytime
         - understands how to put stuff in it's tray and move/dump it
         - has "Golden Retriever energy"
     * RELATIONSHIPS
-        - loves the broom and follows it everywhere
+        - loves the broom and follows it everywhere (this will help invoke empathy from the players)
         - dumps stuff in the fireplace which makes the fireplace tools mad
         - doesn't seem to know what to do with the rest of the objects
     * LANGUAGE
