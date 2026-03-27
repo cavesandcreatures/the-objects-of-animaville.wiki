@@ -25,7 +25,7 @@
         - the "visionary" of C.A.R.E.; has leadership and organization qualities
         - dating Weed, loves him and his committment to C.A.R.E.
         - does the decorating for the town, making it asthetically pleasing and inviting
-        - is quite neat, but her workshop is messy and she has trouble remembering where she put things. This is foreshadowing of the mimics moving things around!
+        - is quite neat, but her workshop is messy and she has trouble remembering where she put things. This is foreshadowing of the mimics moving things around! 
     * BACKSTORY
         - lived in the same city as Weed, and yearned to escape and start her own community
         - heard about an abandoned town in the country and checked it out with Weed
@@ -34,6 +34,7 @@
         - can help the players communicate with the objects and get them on the right track
     * RED HERRING
         - truly wants the best for the constructs but is clearly not in control of them, struggles to understand and communicate with them
+        - seems to keep misplacing things, or noticing that things are not where she left them, but it's actually the mimics moving around
 
 ---
 
