@@ -9,6 +9,7 @@ The story is told in three acts: intros and a tour, a murder investigation, and 
 
 
 - Act Two
+    * the scene itself shouldn't present itself as a murder scene. That should be deduced by the players, perhaps with the help of Weed.
     * build a detailed murder scene. Make sure the players can take a visual snapshot of where everything and everyone is when the view the murder, pending any other actions they may take.
     * this is the time to reveal Weed's previous life as a detective, especially since the players might need some help figuring out how to perform the investigation and interrogations.
     * allude to the answer to the murder but don't give more than cryptic hints. The goal here is not to have the players figure out what has happened, but to make them feel like they can figure it out.
