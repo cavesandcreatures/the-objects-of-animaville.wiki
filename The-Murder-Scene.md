@@ -1,0 +1,3 @@
+Every good murder mystery has a motive and a sequence of events that led to the murder. The players might never uncover the full truth of what happened, but the story will not make sense unless (most of) the clues they receive lead to a logical conclusion, whether directly related to the murder or not. It's not that much different that any other TTRPG: the GM will create a story and the players will uncover it.
+
+TODO figure out the murder story
