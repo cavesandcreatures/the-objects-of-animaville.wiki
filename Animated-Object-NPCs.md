@@ -1,5 +1,6 @@
-* They move around by levitating slightly off the ground (Weed or Flower gave them this ability)
-* Each construct has clear "career path", like a broom is made to clean, a sword is made to fight/defend
+* Flower's animation spell does not require concentration, and she has it tuned up so that it usually lasts about a week before she has to recast it
+* The objects move around by levitating slightly off the ground (Weed or Flower gave them this ability)
+* Each object has clear "career path", like a broom is made to clean, a sword is made to fight/defend
 * All objects are somewhat poor at communication, and give best results when prompted with familiar concepts (e.g., gardening tools need gardening terms)
 * None of them are guilty of the crime, but they might have a hard time conveying that
 
