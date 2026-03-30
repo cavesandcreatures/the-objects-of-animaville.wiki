@@ -55,8 +55,7 @@
         - is heavy, and moves somewhat slowly, but can be dangerous
         - would be a great intro if it rushed to the defense when the players show up in town
         - they have been taught not to harm other objects
-> [!IMPORTANT]
-> This is important because it explains why it wouldn't attack the mimic!
+            - > This is important because it explains why it wouldn't attack the mimic!
     * RELATIONSHIPS
         - protective of other objects that can't defend themselves, as well as Weed and Flower
         - wary of anything they can't destroy, such as each other or other weapons
