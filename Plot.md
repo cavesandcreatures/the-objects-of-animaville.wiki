@@ -6,6 +6,6 @@ Flower leads the tour, and is excited because this is the first time they've eve
 
 When morning comes, the players are awoken by Flower's scream! They rush to the workshop to find her and Weed in the doorway. Once they get a look inside, they see that the objects are all gathered around the broom. The broom has been snapped in half and is laying in the middle of the floor. There has been a murder!
 
-With the guidance of Weed and his previous experience as a detective, the party must interrogate everyone, including the animated objects. Weed can even use his powers of mending to bring the broom back to "life" for short time, allowing the party to get its perspective on what happened.
+Leveraging the guidance of Weed and his previous experience as a detective, the party must interrogate everyone, including the animated objects. Weed can even use his powers of mending to bring the broom back to "life" for short time, allowing the party to get its perspective on what happened.
 
 The party can work together, or talk amongst each other in select groups. Once the interrogations are complete, the party will have numerous clues, and perhaps even a suspect. Regardless of any conclusions the party draws, once the right time comes up, it will be revealed that the murder is actually one or more mimics. They have been blending in with the rest of the objects and hiding in plain sight. The mimics will attack the party, a fight will break out, and once resolved, the adventure will be over.
