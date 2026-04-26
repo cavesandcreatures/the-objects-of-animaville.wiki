@@ -8,7 +8,7 @@
 
 - **Broom**
     * CHARACTERISTICS
-        - keeps its living space tidy, is OBSESSIVE with cleaning
+        - keeps its living space tidy, is OBSESSED with cleaning
         - hates spiders and other bugs
         - cats are scared of it, like a vaccum cleaner
         - C.A.R.E. also taught it to not obsess over cleaning, and how to manage anxiety properly
