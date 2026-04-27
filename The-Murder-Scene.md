@@ -1,7 +1,7 @@
 Every good murder mystery has a motive and a sequence of events that led to the murder. The players might never uncover the full truth of what happened, but the story will never be compelling unless the clues they receive lead them to some sort of conclusion. It's up to the GM whether the players uncover the full truth or not, but what's more important is that the GM has knowledge of what has really happened so that they can fill in plot holes, NPC dialog, and manage a consistent reality among all NPCs as the players begin to uncover the truth.
 
 > [!WARNING]
-> The content of this page should not be shared with the players unless the adventure is finished or the truth is being revealed. None of the NPCs should have a full understanding of the events mentioned here, rather they should have a small amount of knowledge mixed with a bit of confusion or confidence in something that isn't fully accurate. The DM is responsible for balancing the truth and the misleading info, while managing player frustations.
+> The content of this page should not be shared with the players unless the adventure is finished or the truth is being revealed. None of the NPCs should have a full understanding of the events mentioned here, rather they should have a small amount of knowledge mixed with a bit of confusion or confidence in something that isn't fully accurate. The DM is responsible for balancing the truth and the misleading info, while managing the player's progress and frustations.
 
 > [!TIP]
 > If you're unfamiliar with mimics, or would like to know more about them, there's a great video here: https://www.youtube.com/watch?v=hqw5ZRk4D0I
