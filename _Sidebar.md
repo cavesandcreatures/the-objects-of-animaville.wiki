@@ -5,8 +5,6 @@
 
 [Plot][plot]
 
-[The Murder Scene][scene]
-
 # NPCs
 [Human NPCs][hnpc]
 
@@ -18,6 +16,8 @@
 [Key Adventure Points][kap]
 
 [Running the Interrogations][inter]
+
+[The Murder Scene][scene]
 
 [synopsis]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Synopsis
 [wweta]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Who-Will-Enjoy-this-Adventure%3F
