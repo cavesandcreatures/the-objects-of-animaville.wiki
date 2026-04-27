@@ -5,6 +5,8 @@
 
 [Plot][plot]
 
+[The Murder Scene][The-Murder-Scene]
+
 # NPCs
 [Human NPCs][hnpc]
 
