@@ -3,7 +3,7 @@ Every good murder mystery has a motive and a sequence of events that led to the 
 > [!WARNING]
 > The content of this page should not be shared with the players unless the adventure is finished or the truth is being revealed. None of the NPCs should have a full understanding of the events mentioned here, rather they should have a small amount of knowledge mixed with a bit of confusion or confidence in something that isn't fully accurate. The DM is responsible for balancing the truth and the misleading info, while managing player frustations.
 
-> [!INFO]
+> [!TIP]
 > If you're unfamiliar with mimics, or would like to know more about them, there's a great video here: https://www.youtube.com/watch?v=hqw5ZRk4D0I
 
 Mimics have infiltrated the workshop in Animaville. No one in the town knows what a mimic is, including the animated objects. This allows them to go completely undetected while living in the workshop. If the question comes up of how they eat, they're sneaking out at night to hunt animals in the forest, and returning to the workshop before dawn. (Explains why the door is sometimes open in the morning.)
