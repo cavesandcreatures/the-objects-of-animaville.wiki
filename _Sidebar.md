@@ -15,9 +15,9 @@
 # Running the Game
 [Key Adventure Points][kap]
 
-[Running the Interrogations][inter]
-
 [The Murder Scene][scene]
+
+[Running the Interrogations][inter]
 
 [synopsis]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Synopsis
 [wweta]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Who-Will-Enjoy-this-Adventure%3F
