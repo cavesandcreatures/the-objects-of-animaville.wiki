@@ -5,7 +5,7 @@
 
 [Plot][plot]
 
-[The Murder Scene][The-Murder-Scene]
+[The Murder Scene][scene]
 
 # NPCs
 [Human NPCs][hnpc]
@@ -22,6 +22,7 @@
 [synopsis]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Synopsis
 [wweta]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Who-Will-Enjoy-this-Adventure%3F
 [plot]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Plot
+[scene]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/The-Murder-Scene
 [kap]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Key-Adventure-Points
 [hnpc]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Human-NPCs
 [aonpc]: https://github.com/cavesandcreatures/the-objects-of-animaville/wiki/Animated-Object-NPCs
